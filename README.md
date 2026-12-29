@@ -1,5 +1,7 @@
 # Offline Bookstore Sales Analysis
 
+![Bookstore sales: the Power BI dashboard showing sales by region, payment method and time](images/banner.png)
+
 Welcome to the Offline Bookstore Sales Analysis project! This repository contains the code and resources for analyzing and visualizing sales data for an offline bookstore. The project leverages Power BI to create an interactive and user-friendly dashboard that provides valuable insights for the store owner.
 
 ## Features
